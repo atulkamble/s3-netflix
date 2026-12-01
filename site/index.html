@@ -10,70 +10,90 @@
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="./"><span aria-hidden="true">▰</span> Framehouse</a>
+    <a class="brand" href="./"><span aria-hidden="true" class="brand-mark">F</span> FRAMEHOUSE</a>
     <nav aria-label="Main navigation">
-      <a href="#featured">Featured</a>
-      <a href="#collection">Collection</a>
+      <a href="#featured">Home</a>
+      <a href="#collection">Browse</a>
+      <a href="#watchlist" class="watchlink" hidden>My list <span id="list-count">0</span></a>
     </nav>
   </header>
   <main>
     <section class="hero" id="featured" aria-labelledby="hero-title">
       <img class="hero-image" src="https://images.unsplash.com/photo-1755096879129-23e2a9246c02?auto=format&amp;fit=crop&amp;crop=entropy&amp;w=1600&amp;q=82" srcset="https://images.unsplash.com/photo-1755096879129-23e2a9246c02?auto=format&amp;fit=crop&amp;crop=entropy&amp;w=800&amp;q=82 800w, https://images.unsplash.com/photo-1755096879129-23e2a9246c02?auto=format&amp;fit=crop&amp;crop=entropy&amp;w=1600&amp;q=82 1600w" sizes="100vw" alt="" fetchpriority="high">
       <div class="hero-copy wrap">
-        <p class="eyebrow">Now playing</p>
-        <h1 id="hero-title">Signal<br>Study</h1>
-        <p class="metadata">2026 <span>•</span> Experimental <span>•</span> 6 sec</p>
-        <p>A silent short that turns shifting gradients into a study of color and motion.</p>
+        <p class="eyebrow feature-label">Framehouse screening room</p>
+        <h1 id="hero-title">Signal Study</h1>
+        <p class="metadata">2026 <span>·</span> Experimental <span>·</span> 6 sec</p>
+        <p>Color drifts, folds and dissolves in a six-second experiment in motion.</p>
         <div class="actions">
-          <a class="button primary" id="play" href="media/signal-study.mp4"><span aria-hidden="true">▶</span> Play short</a>
-          <a class="button secondary" href="#collection">Explore collection</a>
+          <a class="button primary" id="play" data-play href="media/signal-study.mp4"><span aria-hidden="true">▶</span> Play short</a>
+          <a class="button secondary" href="#collection">Browse titles</a>
         </div>
       </div>
     </section>
 
+    <section class="shelf wrap" aria-labelledby="watch-now-title">
+      <h2 id="watch-now-title">Watch now</h2>
+      <div class="rail">
+        <a class="tile playable" href="media/signal-study.mp4" data-play>
+          <span class="tile-art signal-art"><span class="tile-play" aria-hidden="true">▶</span></span>
+          <span class="tile-caption"><strong>Signal Study</strong><span>Experimental · 6 sec</span></span>
+        </a>
+      </div>
+    </section>
+
     <section class="collection wrap" id="collection" aria-labelledby="collection-title">
-      <h2 id="collection-title">Coming to Framehouse</h2>
-      <p class="muted">Explore four fictional film concepts.</p>
+      <div class="section-head">
+        <div><h2 id="collection-title">Coming soon</h2><p class="muted">Fictional film concepts</p></div>
+        <label class="search" hidden><span class="sr-only">Search upcoming titles</span><input type="search" id="search" placeholder="Search upcoming titles" autocomplete="off"></label>
+      </div>
       <div class="filters" aria-label="Filter by genre" hidden>
         <button type="button" data-filter="All" aria-pressed="true">All</button>
         <button type="button" data-filter="Adventure" aria-pressed="false">Adventure</button>
         <button type="button" data-filter="Thriller" aria-pressed="false">Thriller</button>
         <button type="button" data-filter="Documentary" aria-pressed="false">Documentary</button>
       </div>
-      <div class="cards">
-        <article class="card" data-genre="Adventure">
-          <img src="https://images.unsplash.com/photo-1755096879129-23e2a9246c02?auto=format&amp;fit=crop&amp;crop=entropy&amp;w=640&amp;q=82" alt="" width="640" height="360" loading="lazy">
-          <div class="card-copy">
-            <p class="eyebrow">Adventure</p>
+      <div class="rail cards" id="catalog">
+        <article class="tile card" data-genre="Adventure" data-title="The Quiet Divide">
+          <div class="tile-art"><img src="https://images.unsplash.com/photo-1755096879129-23e2a9246c02?auto=format&amp;fit=crop&amp;crop=entropy&amp;w=640&amp;q=82" alt="" width="640" height="360" loading="lazy"><span class="tile-tag">Adventure</span></div>
+          <div class="tile-caption">
             <h3>The Quiet Divide</h3>
             <p>A lone traveler follows a glacial lake into the mountains.</p>
           </div>
+          <button type="button" class="save" aria-label="Save The Quiet Divide" aria-pressed="false" hidden>+</button>
         </article>
-        <article class="card" data-genre="Thriller">
-          <img src="https://images.unsplash.com/photo-1710610383283-37ecdf156c60?auto=format&amp;fit=crop&amp;crop=entropy&amp;w=640&amp;q=82" alt="" width="640" height="360" loading="lazy">
-          <div class="card-copy">
-            <p class="eyebrow">Thriller</p>
+        <article class="tile card" data-genre="Thriller" data-title="After the Rain">
+          <div class="tile-art"><img src="https://images.unsplash.com/photo-1710610383283-37ecdf156c60?auto=format&amp;fit=crop&amp;crop=entropy&amp;w=640&amp;q=82" alt="" width="640" height="360" loading="lazy"><span class="tile-tag">Thriller</span></div>
+          <div class="tile-caption">
             <h3>After the Rain</h3>
             <p>A chance encounter changes the course of one night in Tokyo.</p>
           </div>
+          <button type="button" class="save" aria-label="Save After the Rain" aria-pressed="false" hidden>+</button>
         </article>
-        <article class="card" data-genre="Documentary">
-          <img src="https://images.unsplash.com/photo-1557995744-18c7f67f4307?auto=format&amp;fit=crop&amp;crop=entropy&amp;w=640&amp;q=82" alt="" width="640" height="360" loading="lazy">
-          <div class="card-copy">
-            <p class="eyebrow">Documentary</p>
+        <article class="tile card" data-genre="Documentary" data-title="The Dune Line">
+          <div class="tile-art"><img src="https://images.unsplash.com/photo-1557995744-18c7f67f4307?auto=format&amp;fit=crop&amp;crop=entropy&amp;w=640&amp;q=82" alt="" width="640" height="360" loading="lazy"><span class="tile-tag">Documentary</span></div>
+          <div class="tile-caption">
             <h3>The Dune Line</h3>
             <p>A journey across sand shaped by wind and shifting light.</p>
           </div>
+          <button type="button" class="save" aria-label="Save The Dune Line" aria-pressed="false" hidden>+</button>
         </article>
-        <article class="card" data-genre="Adventure">
-          <img src="https://images.unsplash.com/photo-1673332859942-e91cab379e67?auto=format&amp;fit=crop&amp;crop=entropy&amp;w=640&amp;q=82" alt="" width="640" height="360" loading="lazy">
-          <div class="card-copy">
-            <p class="eyebrow">Adventure</p>
+        <article class="tile card" data-genre="Adventure" data-title="Into the Pines">
+          <div class="tile-art"><img src="https://images.unsplash.com/photo-1673332859942-e91cab379e67?auto=format&amp;fit=crop&amp;crop=entropy&amp;w=640&amp;q=82" alt="" width="640" height="360" loading="lazy"><span class="tile-tag">Adventure</span></div>
+          <div class="tile-caption">
             <h3>Into the Pines</h3>
             <p>A trail through a fog-covered forest leads far from home.</p>
           </div>
+          <button type="button" class="save" aria-label="Save Into the Pines" aria-pressed="false" hidden>+</button>
         </article>
       </div>
+      <p id="empty-results" class="muted" hidden>No titles match your search.</p>
+    </section>
+
+    <section class="shelf wrap" id="watchlist" aria-labelledby="list-title" hidden>
+      <h2 id="list-title">My list</h2>
+      <p id="empty-list" class="muted">Save upcoming titles with the + button.</p>
+      <ul id="saved-titles" class="saved-titles"></ul>
     </section>
   </main>
 

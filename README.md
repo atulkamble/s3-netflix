@@ -1,6 +1,6 @@
 # Framehouse | Amazon S3 Static Video Website
 
-Build a small streaming-style website and learn how Amazon S3 serves HTML, CSS, and video. The homepage includes a cinematic feature, an in-page player for the original six-second animation, and a genre filter for four fictional film concepts. It uses plain HTML, CSS, and JavaScript. The photographs load from Unsplash over HTTPS.
+Build a small streaming-style website and learn how Amazon S3 serves HTML, CSS, and video. The homepage includes a cinematic feature, an in-page player for the original six-second animation, and a scrollable catalog with search and genre filters, and a watchlist saved in your browser. It uses plain HTML, CSS, and JavaScript. The photographs load from Unsplash over HTTPS.
 
 **Request flow:** Browser → S3 website endpoint → HTML, CSS, and MP4 objects in the bucket.
 
@@ -8,7 +8,7 @@ Build a small streaming-style website and learn how Amazon S3 serves HTML, CSS, 
 | --- | --- |
 | `site/index.html` | Home page and video player |
 | `site/styles.css` | Responsive page styling |
-| `site/app.js` | Video dialog and genre filters |
+| `site/app.js` | Video dialog, search, filters, and watchlist |
 | `site/error.html` | Custom error page |
 | `site/media/signal-study.mp4` | Silent H.264 demo clip |
 | [aws/bucket-policy.json](aws/bucket-policy.json) | Public object-read policy template |

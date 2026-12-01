@@ -37,4 +37,4 @@ curl -i "$SITE_URL/missing-page"
 
 ## Practice
 
-Add a fictional film card in `site/index.html` with a `data-genre` that matches an existing genre filter. Upload the updated index and verify it appears under both **All** and its genre.
+Add a fictional film card in `site/index.html` with a unique `data-title`, a `.save` button, and a `data-genre` that matches an existing genre filter. Upload the updated index and verify it appears under both **All** and its genre. Search for its title, save it, reload the page, and remove it from **My list**.
