@@ -1,6 +1,6 @@
 # Framehouse | Amazon S3 Static Video Website
 
-Build a small streaming-style website and learn how Amazon S3 serves HTML, CSS, and video. The homepage includes a cinematic feature, an in-page player for the original six-second animation, and a scrollable catalog with search and genre filters, and a watchlist saved in your browser. It uses plain HTML, CSS, and JavaScript. The photographs load from Unsplash over HTTPS.
+Build a small streaming-style website and learn how Amazon S3 serves HTML, CSS, and video. The homepage includes a cinematic feature, an in-page player for the original six-second animation, and a scrollable catalog with search and genre filters, and a watchlist saved in your browser. It uses plain HTML, CSS, and JavaScript. Signal Study is bundled for S3 hosting. Four Blender Foundation films and their thumbnails load over HTTPS from Google's sample media bucket.
 
 **Request flow:** Browser → S3 website endpoint → HTML, CSS, and MP4 objects in the bucket.
 
@@ -60,7 +60,7 @@ aws s3 sync site/ "s3://${BUCKET_NAME}/"
 
 ## 6. Test the website
 
-Open the **HTTP** bucket website endpoint in a browser. Direct S3 website endpoints support HTTP only. Confirm that the page is styled, the photos appear, the genre filters respond, and the clip plays and seeks. Then open `/missing-page` to check the custom error page. See the [verification guide](docs/verification.md) for terminal checks.
+Open the **HTTP** bucket website endpoint in a browser. Direct S3 website endpoints support HTTP only. Confirm that the page is styled, the artwork appears, the genre filters respond, and each movie plays and seeks. Then open `/missing-page` to check the custom error page. See the [verification guide](docs/verification.md) for terminal checks.
 
 ## 7. Clean up
 
@@ -68,9 +68,13 @@ In the S3 console, select the lab bucket and choose **Empty**. Once empty, selec
 
 [AWS documentation for static website hosting](https://docs.aws.amazon.com/AmazonS3/latest/userguide/HostingWebsiteOnS3Setup.html)
 
-## Photography
+## Media credits
 
-- [Mountain lake](https://unsplash.com/photos/3fH-Ymc1ylg)
-- [Tokyo crossing](https://unsplash.com/photos/8nigJItHxkU)
-- [Sand dunes](https://unsplash.com/photos/r8eL7SY3lHA)
-- [Misty forest](https://unsplash.com/photos/MCGO7Xn9xds)
+- Featured photograph: [Mountain lake on Unsplash](https://unsplash.com/photos/3fH-Ymc1ylg).
+- **Signal Study** is the original bundled clip.
+- **Big Buck Bunny** (2008) · [Blender Foundation project](https://peach.blender.org/) · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) · [MP4](https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4)
+- **Sintel** (2010) · [Blender Foundation project](https://durian.blender.org/) · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) · [MP4](https://storage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4)
+- **Tears of Steel** (2012) · [Blender Foundation project](https://mango.blender.org/) · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) · [MP4](https://storage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4)
+- **Elephants Dream** (2006) · [Blender Foundation project](https://orange.blender.org/) · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/) · [MP4](https://storage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4)
+
+To host the four films from S3, obtain copies from their project pages, retain their credits, put the MP4s under `site/media/`, and change each movie link to its local MP4 path before syncing the site.

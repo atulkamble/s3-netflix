@@ -135,3 +135,7 @@ nav a { white-space: nowrap; }
   .rail { grid-auto-columns: min(78%, 19rem); }
 }
 @media (prefers-reduced-motion: reduce) { .tile-art img { transition: none; } }
+
+.movie-play .tile-play { position: absolute; inset: 50% auto auto 50%; transform: translate(-50%, -50%); }
+.movie-play:hover .tile-play, .movie-play:focus-visible .tile-play { background: var(--accent); color: #10202c; }
+.movie-play:focus-visible { outline-offset: -4px; }

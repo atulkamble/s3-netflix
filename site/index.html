@@ -26,7 +26,7 @@
         <p class="metadata">2026 <span>·</span> Experimental <span>·</span> 6 sec</p>
         <p>Color drifts, folds and dissolves in a six-second experiment in motion.</p>
         <div class="actions">
-          <a class="button primary" id="play" data-play href="media/signal-study.mp4"><span aria-hidden="true">▶</span> Play short</a>
+          <a class="button primary" id="play" data-play="Signal Study" href="media/signal-study.mp4"><span aria-hidden="true">▶</span> Play short</a>
           <a class="button secondary" href="#collection">Browse titles</a>
         </div>
       </div>
@@ -35,7 +35,7 @@
     <section class="shelf wrap" aria-labelledby="watch-now-title">
       <h2 id="watch-now-title">Watch now</h2>
       <div class="rail">
-        <a class="tile playable" href="media/signal-study.mp4" data-play>
+        <a class="tile playable" href="media/signal-study.mp4" data-play="Signal Study">
           <span class="tile-art signal-art"><span class="tile-play" aria-hidden="true">▶</span></span>
           <span class="tile-caption"><strong>Signal Study</strong><span>Experimental · 6 sec</span></span>
         </a>
@@ -44,47 +44,63 @@
 
     <section class="collection wrap" id="collection" aria-labelledby="collection-title">
       <div class="section-head">
-        <div><h2 id="collection-title">Coming soon</h2><p class="muted">Fictional film concepts</p></div>
-        <label class="search" hidden><span class="sr-only">Search upcoming titles</span><input type="search" id="search" placeholder="Search upcoming titles" autocomplete="off"></label>
+        <div><h2 id="collection-title">Open movies</h2><p class="muted">Blender Foundation short films</p></div>
+        <label class="search" hidden><span class="sr-only">Search movies</span><input type="search" id="search" placeholder="Search movies" autocomplete="off"></label>
       </div>
       <div class="filters" aria-label="Filter by genre" hidden>
         <button type="button" data-filter="All" aria-pressed="true">All</button>
-        <button type="button" data-filter="Adventure" aria-pressed="false">Adventure</button>
-        <button type="button" data-filter="Thriller" aria-pressed="false">Thriller</button>
-        <button type="button" data-filter="Documentary" aria-pressed="false">Documentary</button>
+        <button type="button" data-filter="Comedy" aria-pressed="false">Comedy</button>
+        <button type="button" data-filter="Fantasy" aria-pressed="false">Fantasy</button>
+        <button type="button" data-filter="Sci-fi" aria-pressed="false">Sci-fi</button>
       </div>
       <div class="rail cards" id="catalog">
-        <article class="tile card" data-genre="Adventure" data-title="The Quiet Divide">
-          <div class="tile-art"><img src="https://images.unsplash.com/photo-1755096879129-23e2a9246c02?auto=format&amp;fit=crop&amp;crop=entropy&amp;w=640&amp;q=82" alt="" width="640" height="360" loading="lazy"><span class="tile-tag">Adventure</span></div>
+        <article class="tile card" data-genre="Comedy" data-title="Big Buck Bunny">
+          <a class="tile-art movie-play" href="https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" data-play="Big Buck Bunny" aria-label="Play Big Buck Bunny">
+            <img src="https://storage.googleapis.com/gtv-videos-bucket/sample/images/BigBuckBunny.jpg" alt="" width="640" height="360" loading="lazy">
+            <span class="tile-tag">Comedy</span>
+            <span class="tile-play" aria-hidden="true">▶</span>
+          </a>
           <div class="tile-caption">
-            <h3>The Quiet Divide</h3>
-            <p>A lone traveler follows a glacial lake into the mountains.</p>
+            <h3>Big Buck Bunny</h3>
+            <p>2008 · Blender Foundation</p>
           </div>
-          <button type="button" class="save" aria-label="Save The Quiet Divide" aria-pressed="false" hidden>+</button>
+          <button type="button" class="save" aria-label="Save Big Buck Bunny" aria-pressed="false" hidden>+</button>
         </article>
-        <article class="tile card" data-genre="Thriller" data-title="After the Rain">
-          <div class="tile-art"><img src="https://images.unsplash.com/photo-1710610383283-37ecdf156c60?auto=format&amp;fit=crop&amp;crop=entropy&amp;w=640&amp;q=82" alt="" width="640" height="360" loading="lazy"><span class="tile-tag">Thriller</span></div>
+        <article class="tile card" data-genre="Fantasy" data-title="Sintel">
+          <a class="tile-art movie-play" href="https://storage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4" data-play="Sintel" aria-label="Play Sintel">
+            <img src="https://storage.googleapis.com/gtv-videos-bucket/sample/images/Sintel.jpg" alt="" width="640" height="360" loading="lazy">
+            <span class="tile-tag">Fantasy</span>
+            <span class="tile-play" aria-hidden="true">▶</span>
+          </a>
           <div class="tile-caption">
-            <h3>After the Rain</h3>
-            <p>A chance encounter changes the course of one night in Tokyo.</p>
+            <h3>Sintel</h3>
+            <p>2010 · Blender Foundation</p>
           </div>
-          <button type="button" class="save" aria-label="Save After the Rain" aria-pressed="false" hidden>+</button>
+          <button type="button" class="save" aria-label="Save Sintel" aria-pressed="false" hidden>+</button>
         </article>
-        <article class="tile card" data-genre="Documentary" data-title="The Dune Line">
-          <div class="tile-art"><img src="https://images.unsplash.com/photo-1557995744-18c7f67f4307?auto=format&amp;fit=crop&amp;crop=entropy&amp;w=640&amp;q=82" alt="" width="640" height="360" loading="lazy"><span class="tile-tag">Documentary</span></div>
+        <article class="tile card" data-genre="Sci-fi" data-title="Tears of Steel">
+          <a class="tile-art movie-play" href="https://storage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4" data-play="Tears of Steel" aria-label="Play Tears of Steel">
+            <img src="https://storage.googleapis.com/gtv-videos-bucket/sample/images/TearsOfSteel.jpg" alt="" width="640" height="360" loading="lazy">
+            <span class="tile-tag">Sci-fi</span>
+            <span class="tile-play" aria-hidden="true">▶</span>
+          </a>
           <div class="tile-caption">
-            <h3>The Dune Line</h3>
-            <p>A journey across sand shaped by wind and shifting light.</p>
+            <h3>Tears of Steel</h3>
+            <p>2012 · Blender Foundation</p>
           </div>
-          <button type="button" class="save" aria-label="Save The Dune Line" aria-pressed="false" hidden>+</button>
+          <button type="button" class="save" aria-label="Save Tears of Steel" aria-pressed="false" hidden>+</button>
         </article>
-        <article class="tile card" data-genre="Adventure" data-title="Into the Pines">
-          <div class="tile-art"><img src="https://images.unsplash.com/photo-1673332859942-e91cab379e67?auto=format&amp;fit=crop&amp;crop=entropy&amp;w=640&amp;q=82" alt="" width="640" height="360" loading="lazy"><span class="tile-tag">Adventure</span></div>
+        <article class="tile card" data-genre="Sci-fi" data-title="Elephants Dream">
+          <a class="tile-art movie-play" href="https://storage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4" data-play="Elephants Dream" aria-label="Play Elephants Dream">
+            <img src="https://storage.googleapis.com/gtv-videos-bucket/sample/images/ElephantsDream.jpg" alt="" width="640" height="360" loading="lazy">
+            <span class="tile-tag">Sci-fi</span>
+            <span class="tile-play" aria-hidden="true">▶</span>
+          </a>
           <div class="tile-caption">
-            <h3>Into the Pines</h3>
-            <p>A trail through a fog-covered forest leads far from home.</p>
+            <h3>Elephants Dream</h3>
+            <p>2006 · Blender Foundation</p>
           </div>
-          <button type="button" class="save" aria-label="Save Into the Pines" aria-pressed="false" hidden>+</button>
+          <button type="button" class="save" aria-label="Save Elephants Dream" aria-pressed="false" hidden>+</button>
         </article>
       </div>
       <p id="empty-results" class="muted" hidden>No titles match your search.</p>
@@ -92,7 +108,7 @@
 
     <section class="shelf wrap" id="watchlist" aria-labelledby="list-title" hidden>
       <h2 id="list-title">My list</h2>
-      <p id="empty-list" class="muted">Save upcoming titles with the + button.</p>
+      <p id="empty-list" class="muted">Save movies with the + button.</p>
       <ul id="saved-titles" class="saved-titles"></ul>
     </section>
   </main>
@@ -102,10 +118,9 @@
       <h2 id="player-title">Signal Study</h2>
       <form method="dialog"><button type="submit" aria-label="Close player" autofocus>×</button></form>
     </div>
-    <video controls playsinline preload="none" aria-label="Signal Study silent animation">
-      <source src="media/signal-study.mp4" type="video/mp4">
-    </video>
-    <p class="player-note">Silent short · <a href="media/signal-study.mp4">Open MP4 directly</a></p>
+    <video controls playsinline preload="none" aria-labelledby="player-title"></video>
+    <p id="playback-error" class="player-note" role="status" hidden>The video couldn’t load. Try the direct link below.</p>
+    <p class="player-note"><a id="direct-video" href="media/signal-study.mp4">Open MP4 directly</a></p>
   </dialog>
 
   <footer class="wrap"><a class="brand" href="./">Framehouse</a><a href="https://github.com/atulkamble/s3-netflix">Amazon S3 lab</a></footer>

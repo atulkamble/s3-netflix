@@ -37,4 +37,8 @@ curl -i "$SITE_URL/missing-page"
 
 ## Practice
 
-Add a fictional film card in `site/index.html` with a unique `data-title`, a `.save` button, and a `data-genre` that matches an existing genre filter. Upload the updated index and verify it appears under both **All** and its genre. Search for its title, save it, reload the page, and remove it from **My list**.
+Add a film card in `site/index.html` with a unique `data-title`, a `.save` button, a `data-play` link to the MP4, and a `data-genre` that matches an existing genre filter. Upload the updated index and verify it appears under both **All** and its genre. Search for its title, save it, reload the page, and remove it from **My list**.
+
+## Check each title
+
+Open each of the five titles and verify the dialog title, playback, seeking, and the direct MP4 link. Close the player between titles and check that playback stops. The four open movies require browser access to `storage.googleapis.com`.

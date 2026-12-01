@@ -1,5 +1,12 @@
 const player = document.querySelector('#player');
 const video = player.querySelector('video');
+const playerTitle = document.querySelector('#player-title');
+const directVideo = document.querySelector('#direct-video');
+const playbackError = document.querySelector('#playback-error');
+
+video.addEventListener('error', () => {
+  if (player.open) playbackError.hidden = false;
+});
 const filters = document.querySelector('.filters');
 const cards = [...document.querySelectorAll('[data-title]')];
 const search = document.querySelector('#search');
@@ -24,6 +31,10 @@ if (typeof player.showModal === 'function') {
       if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
       playerTrigger = link;
+      playbackError.hidden = true;
+      playerTitle.textContent = link.dataset.play;
+      directVideo.href = link.href;
+      video.src = link.href;
       player.showModal();
       video.play().catch(() => {
         // Native controls are available if the browser blocks autoplay.
@@ -32,6 +43,8 @@ if (typeof player.showModal === 'function') {
   });
   player.addEventListener('close', () => {
     video.pause();
+    video.removeAttribute('src');
+    video.load();
     playerTrigger?.focus();
   });
 }
