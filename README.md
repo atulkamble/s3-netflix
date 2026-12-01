@@ -11,6 +11,7 @@ Build a small streaming-style website and learn how Amazon S3 serves HTML, CSS, 
 | `site/app.js` | Video dialog, search, filters, and watchlist |
 | `site/error.html` | Custom error page |
 | `site/media/signal-study.mp4` | Silent H.264 demo clip |
+| `site/media/signal-study.jpg` | Thumbnail extracted from the clip |
 | [aws/bucket-policy.json](aws/bucket-policy.json) | Public object-read policy template |
 | [docs/verification.md](docs/verification.md) | Test commands, troubleshooting, and practice |
 
@@ -34,8 +35,8 @@ Open <http://127.0.0.1:8000>, choose **Play short**, close the player, and try t
 ## 3. Upload the site
 
 1. On the bucket's **Objects** tab, select **Upload → Add files**. Upload `index.html`, `styles.css`, `app.js`, and `error.html` from `site/` to the bucket root.
-2. Create a folder named `media`. Open it and upload `signal-study.mp4` from `site/media/`.
-3. Confirm that the object keys are `index.html`, `styles.css`, `app.js`, `error.html`, and `media/signal-study.mp4`.
+2. Create a folder named `media`. Open it and upload `signal-study.mp4` and `signal-study.jpg` from `site/media/`.
+3. Confirm that the object keys are `index.html`, `styles.css`, `app.js`, `error.html`, `media/signal-study.mp4`, and `media/signal-study.jpg`.
 
 If AWS CLI access is already configured, you can upload the same files from the repository root:
 

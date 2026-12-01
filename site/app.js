@@ -34,6 +34,10 @@ if (typeof player.showModal === 'function') {
       playbackError.hidden = true;
       playerTitle.textContent = link.dataset.play;
       directVideo.href = link.href;
+      const thumbnail = link.querySelector('img');
+      const poster = link.dataset.poster || thumbnail?.getAttribute('src');
+      if (poster) video.poster = poster;
+      else video.removeAttribute('poster');
       video.src = link.href;
       player.showModal();
       video.play().catch(() => {

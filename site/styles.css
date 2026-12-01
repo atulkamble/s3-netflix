@@ -121,7 +121,6 @@ nav a { white-space: nowrap; }
 .tile-caption { display: grid; gap: .15rem; padding: .75rem .85rem 1rem; }
 .tile-caption h3 { margin: 0; }
 .tile-caption p, .tile-caption > span { margin: 0; color: var(--muted); font-size: .86rem; }
-.signal-art { display: grid; place-items: center; background: conic-gradient(from 32deg at 62% 55%, #101c30, #5bc1b9, #b5f3e7, #213257, #101c30); }
 .tile-play, .save { display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border: 1px solid #b0c8d5; border-radius: 50%; background: #101722e8; color: #fff; }
 .save { position: absolute; top: .55rem; right: .55rem; font-size: 1.25rem; cursor: pointer; }
 .save[aria-pressed="true"], .filters button[aria-pressed="true"] { color: #10202c; background: var(--accent); }

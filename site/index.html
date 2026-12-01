@@ -26,7 +26,7 @@
         <p class="metadata">2026 <span>·</span> Experimental <span>·</span> 6 sec</p>
         <p>Color drifts, folds and dissolves in a six-second experiment in motion.</p>
         <div class="actions">
-          <a class="button primary" id="play" data-play="Signal Study" href="media/signal-study.mp4"><span aria-hidden="true">▶</span> Play short</a>
+          <a class="button primary" id="play" data-play="Signal Study" data-poster="media/signal-study.jpg" href="media/signal-study.mp4"><span aria-hidden="true">▶</span> Play short</a>
           <a class="button secondary" href="#collection">Browse titles</a>
         </div>
       </div>
@@ -36,7 +36,7 @@
       <h2 id="watch-now-title">Watch now</h2>
       <div class="rail">
         <a class="tile playable" href="media/signal-study.mp4" data-play="Signal Study">
-          <span class="tile-art signal-art"><span class="tile-play" aria-hidden="true">▶</span></span>
+          <span class="tile-art movie-play"><img src="media/signal-study.jpg" alt="" width="480" height="270"><span class="tile-play" aria-hidden="true">▶</span></span>
           <span class="tile-caption"><strong>Signal Study</strong><span>Experimental · 6 sec</span></span>
         </a>
       </div>
@@ -118,7 +118,7 @@
       <h2 id="player-title">Signal Study</h2>
       <form method="dialog"><button type="submit" aria-label="Close player" autofocus>×</button></form>
     </div>
-    <video controls playsinline preload="none" aria-labelledby="player-title"></video>
+    <video controls playsinline preload="none" poster="media/signal-study.jpg" aria-labelledby="player-title"></video>
     <p id="playback-error" class="player-note" role="status" hidden>The video couldn’t load. Try the direct link below.</p>
     <p class="player-note"><a id="direct-video" href="media/signal-study.mp4">Open MP4 directly</a></p>
   </dialog>
