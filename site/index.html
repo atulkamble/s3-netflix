@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Framehouse | Screening Room</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="./">Framehouse</a>
+    <a href="#screening">Screening room</a>
+  </header>
+  <main>
+    <section class="feature" aria-labelledby="feature-title">
+      <div>
+        <p class="label">Featured short</p>
+        <h1 id="feature-title">Signal Study</h1>
+        <p>A short experiment in color and motion.</p>
+        <a class="button" href="#screening">Watch the short</a>
+      </div>
+    </section>
+    <section id="screening" aria-labelledby="screening-title">
+      <h2 id="screening-title">Screening room</h2>
+      <p>Signal Study · 6 seconds · Silent animation</p>
+      <video controls playsinline preload="metadata" aria-label="Signal Study, a silent color animation">
+        <source src="media/signal-study.mp4" type="video/mp4">
+        Your browser does not support the video player.
+      </video>
+      <p><a href="media/signal-study.mp4">Open MP4 directly</a></p>
+    </section>
+  </main>
+  <footer>Framehouse · Amazon S3 static website lab</footer>
+</body>
+</html>
